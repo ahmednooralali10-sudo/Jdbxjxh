@@ -3,6 +3,7 @@ gunicorn
 requests
 httpx
 protobuf
+protobuf-decoder
 pycryptodome
 psutil
 PyJWT
