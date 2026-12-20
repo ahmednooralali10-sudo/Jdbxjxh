@@ -20,8 +20,8 @@ from bot_core import (
 
 app = Flask(__name__)
 
-DEFAULT_UID = "4555614387"
-DEFAULT_PW = "S7LZFLTWZ3J7-S1X_TEAM"
+DEFAULT_UID = "8416732769"
+DEFAULT_PW = "721d84e50cfaf715a39f"
 DEFAULT_REGION = "ME"
 
 _STATE_LOCK = threading.Lock()
